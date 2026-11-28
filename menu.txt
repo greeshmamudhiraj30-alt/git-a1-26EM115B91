@@ -1,3 +1,5 @@
 Samosa - 15
-Tea - 10
+Tea - 12
 Veg Sandwich - 30
+Pizza - 50
+Coffee - 20
