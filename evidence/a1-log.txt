@@ -1,0 +1,7 @@
+bc75744 Add assignment 1 answers
+ff12ffd Add burger to canteen menu
+7aef579 Rename menu and remove old prices file
+7cb6c8a Add old menu prices record
+930aa0e Add gitignore rules for log and env files
+3722471 Update canteen menu items and prices
+e857635 Add initial canteen menu
