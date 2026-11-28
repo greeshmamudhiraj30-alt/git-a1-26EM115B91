@@ -3,3 +3,4 @@ Tea - 12
 Veg Sandwich - 30
 Pizza - 50
 Coffee - 20
+Burger - 60
